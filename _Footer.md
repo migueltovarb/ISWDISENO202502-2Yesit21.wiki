@@ -1,0 +1,1 @@
+Buenas Profesor, le comparto el link del video de la presentación por este medio ya que por motivo de mi internet le envié solo el link del git sin el link del video
