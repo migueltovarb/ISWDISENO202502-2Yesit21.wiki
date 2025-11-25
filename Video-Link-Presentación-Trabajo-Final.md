@@ -1,0 +1,1 @@
+https://campusuccedu-my.sharepoint.com/:v:/r/personal/marlon_andradec_campusucc_edu_co/Documents/Grabaci%C3%B3n%20de%20pantalla%202025-11-24%20192534%202.mp4?csf=1&web=1&e=qtrgdb&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D
